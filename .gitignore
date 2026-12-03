@@ -123,3 +123,6 @@ temp/
 *.tmp
 *.bak
 config.bat
+
+# Environment secrets (never commit)
+.env.*.local
